@@ -8,14 +8,15 @@
 # * **No Liability:** The authors and contributors shall not be held liable for any direct, indirect, or incidental damages resulting from the use or misuse of this information.
 # * **Legal & Regulatory Compliance:** Ensure that modifying your device complies with your local laws and wireless regulations.
 
-In this guide we will install openwrt on a fritzbox7412 with vdsl2 vectoring support on a Deutsche Telekom consumer DSL.
+In this guide we will install Openwrt on a fritzbox7412 with vdsl2 vectoring support on a Deutsche Telekom consumer DSL.
 
 Hardware setup
-1 Linux PC --- Ethernet cable --- 2.Fritzbox 7412
+
+1 Cachyos Linux PC --- Ethernet cable --- 2.FritzBox 7412
 
 Software setup:
 
-cachyos linux
+Cachyos Linux
 
 sudo pacman -Suy --needed python3 ncftp openssh
 mkdir -p ~/fritzbox_7412/openwrt/setup/
