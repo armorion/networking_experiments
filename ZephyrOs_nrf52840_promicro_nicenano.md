@@ -1,4 +1,13 @@
-# Disclaimer: Perform all steps at your own risk!
+# [!WARNING]
+# *Disclaimer: Proceed at Your Own Risk**
+# 
+# Flashing custom firmware or modifying device software carries inherent risks, including permanent hardware damage ("bricking"), data loss, and voiding your manufacturer's warranty.
+# 
+# * **No Warranty:** All guides, scripts, and files in this repository are provided **"AS IS"** without warranty of any kind, express or implied.
+# * **User Responsibility:** You are solely responsible for verifying file compatibility, checking hashes/checksums, and backing up your data before proceeding.
+# * **No Liability:** The authors and contributors shall not be held liable for any direct, indirect, or incidental damages resulting from the use or misuse of this information.
+# * **Legal & Regulatory Compliance:** Ensure that modifying your device complies with your local laws and wireless regulations.
+
 # In this guide we will create a bluetooth low energy network usb adapter in order to connect to a RFC7668 6lowpan ipv6 network. I'm using Cachyos.
 # Hardware = ZephyrOS_nrf52840_promicro_nicenano.
 # OS = ZephyrOS
