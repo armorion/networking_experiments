@@ -42,7 +42,7 @@ sudo ip link add name z type bridge
 sudo ip addr add 10.0.1.1/28 broadcast 10.0.1.15 dev z
 sudo ip link set dev z up
 sudo sysctl -w net.ipv4.ip_forward=1
-# -only uncomment if you know what your doing- sudo nft flush ruleset
+# -only uncomment if you know what you're doing- sudo nft flush ruleset
 sudo nft add table ip nat
 sudo nft add chain ip nat postrouting '{ type nat hook postrouting priority srcnat; }'
 sudo nft add rule ip nat postrouting oifname "wlan0" masquerade
