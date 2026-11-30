@@ -4,3 +4,4 @@ Current guides:
 
 ZephyrOs_hci_usb_nrf52840_promicro_nicenano.md
 RFC7668_6lowpan.md
+openwrt_fritzbox7412.md
