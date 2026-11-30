@@ -2,7 +2,7 @@ Welcome. In this repository I placed some guides to help you setting up networki
 
 Current guides:
 
-# IOT RTOS ZephyrOS building and flashing:
+# ZephyrOS building and flashing:
 
 ZephyrOs_hci_usb_nrf52840_promicro_nicenano.md
 
