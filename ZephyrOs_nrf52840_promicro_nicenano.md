@@ -1,3 +1,4 @@
+# Perform all steps on your at your own risk!
 # In this guide we will create a bluetooth low energy network usb adapter in order to connect to a RFC7668 6lowpan ipv6 network. I'm using Cachyos.
 # Hardware = ZephyrOS_nrf52840_promicro_nicenano.
 # OS = ZephyrOS
