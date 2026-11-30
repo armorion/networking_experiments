@@ -1,3 +1,14 @@
+# [!CAUTION]
+# **Network Configuration Notice**
+# 
+# Following these steps modifies your system's network settings, routing, or firewall rules.
+# 
+# * **Connectivity Loss:** Incorrectly applying network changes can disrupt your connection or lock you out of remote/headless systems (e.g., over SSH). Keep a local console available or schedule a fallback reboot when testing changes remotely.
+# * **Security Exposure:** Opening ports, disabling firewall rules, or bridging interfaces can expose your device or local network to unauthorized traffic. Review your security rules before deploying to production.
+# * **IP Conflicts & Disruption:** Ensure custom IP addresses, subnets, and DHCP settings do not conflict with existing devices on your network.
+# * **Authorized Use Only:** Only apply these configurations on networks and systems you own or have explicit permission to manage.
+
+
 # RFC_7668_6lowpan
 
 # linux_example_server_random_mac=DE:B2:A0:03:23:BC
